@@ -1,1 +1,232 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CSS Lab 04 | Vũ Thị Ngọc Ánh</title><link rel="stylesheet" href="css/style.css"></head><body><main><header><div class="avatar" aria-label="Ảnh đại diện chữ cái">NA</div><div><small>UEH · PHÁT TRIỂN ỨNG DỤNG TMĐT</small><h1>CSS cơ bản — Lab 04</h1><strong>Vũ Thị Ngọc Ánh</strong><br>MSSV: 87243020289 · LHP: 26C3INF50902701<br><a href="https://github.com/chloe8724">GitHub cá nhân</a></div></header><section class="panel"><h2>Giới thiệu</h2><p>Lab 04 thực hành định dạng HTML bằng CSS, từ các cách khai báo đến bộ chọn, cascade, box model và typography. CSS giúp giao diện website dễ đọc, nhất quán và hỗ trợ trải nghiệm mua sắm.</p></section><h2>13 bài thực hành</h2><div class="grid"><a class="tile" href="Lab04/lab04-exercise01.html"><span class="num">EXERCISE 4.1</span><h3>Adding Styles</h3><p>Định dạng tiêu đề bằng thuộc tính style: chữ đỏ, nền xám.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise02.html"><span class="num">EXERCISE 4.2</span><h3>Embedded Style Sheets</h3><p>Khai báo style trong head, bỏ inline CSS để tiêu đề xanh trên nền vàng; thử thứ tự và kế thừa font.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise03.html"><span class="num">EXERCISE 4.3</span><h3>External Style Sheets</h3><p>Tách quy tắc định dạng header, footer, nav và font sang file CSS riêng.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise04.html"><span class="num">EXERCISE 4.4</span><h3>Element, Class, and ID Selectors</h3><p>Dùng h3#reviews và .first để định dạng tiêu đề và thông tin người đánh giá.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise05.html"><span class="num">EXERCISE 4.5</span><h3>Attribute Selectors</h3><p>Thử bộ chọn thuộc tính title; kết quả cuối dùng [title^="Calgary"].</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise06.html"><span class="num">EXERCISE 4.6</span><h3>Pseudo Selectors and Lists</h3><p>Định dạng link, visited, hover và menu ngang.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise07.html"><span class="num">EXERCISE 4.7</span><h3>Contextual Selectors</h3><p>Thử quan hệ hậu duệ, con trực tiếp và anh em; kết quả cuối dùng h3~p.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise08.html"><span class="num">EXERCISE 4.8</span><h3>CSS Cascade</h3><p>So sánh bộ chọn phần tử, class và id bằng màu chữ và kích thước.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise09.html"><span class="num">EXERCISE 4.9</span><h3>Borders, Margins, and Padding</h3><p>Reset CSS, thiết lập margin, padding, border và nền figure.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise10.html"><span class="num">EXERCISE 4.10</span><h3>Background Style</h3><p>Tạo vùng chia sẻ bo góc và dùng sprite với background-position.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise11.html"><span class="num">EXERCISE 4.11</span><h3>CSS Font Sizes</h3><p>Thiết lập kích thước chữ bằng px, rem và phần trăm.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise12.html"><span class="num">EXERCISE 4.12</span><h3>CSS Fonts</h3><p>Khai báo Google Fonts Lobster và Lato qua HTTPS.</p><span> Xem bài →</span></a><a class="tile" href="Lab04/lab04-exercise13.html"><span class="num">EXERCISE 4.13</span><h3>CSS Paragraphs</h3><p>Căn phải, thụt đầu dòng, line-height, chữ hoa, giãn chữ và đổ bóng.</p><span> Xem bài →</span></a></div><section class="panel"><h2>Kiến thức đã học</h2><p>Em phân biệt ba cách khai báo CSS, chọn phần tử theo thuộc tính và quan hệ, hiểu độ ưu tiên của quy tắc, kiểm soát kích thước hộp, nền và kiểu chữ.</p><h2>Tự đánh giá</h2><p>Qua Lab 04, em hiểu cách CSS tách phần trình bày khỏi nội dung HTML. Em thấy bài CSS Cascade hữu ích vì giúp xác định nguyên nhân khi một quy tắc không được áp dụng như mong muốn. Box Model cũng giúp em kiểm soát khoảng cách giữa các thành phần. Trong website thương mại điện tử, em có thể vận dụng các kiến thức này để thiết kế thẻ sản phẩm, menu điều hướng, nút mua hàng và khu vực đánh giá nhất quán. Em cần tiếp tục luyện tập responsive CSS và cách tổ chức stylesheet để giao diện dễ bảo trì hơn.</p></section><footer>Lab 04 · Vũ Thị Ngọc Ánh</footer></main></body></html>
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS Lab 04 | Vũ Thị Ngọc Ánh</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<main>
+
+    <!-- THÔNG TIN SINH VIÊN -->
+    <header>
+        <div class="avatar" aria-label="Ảnh đại diện chữ cái">NA</div>
+
+        <div>
+            <small>UEH · PHÁT TRIỂN ỨNG DỤNG TMĐT</small>
+            <h1>CSS cơ bản — Lab 04</h1>
+            <strong>Vũ Thị Ngọc Ánh</strong><br>
+            MSSV: 87243020289 · LHP: 26C3INF50902701<br>
+            <a href="https://github.com/chloe8724">GitHub cá nhân</a>
+        </div>
+    </header>
+
+    <!-- GIỚI THIỆU -->
+    <section class="panel">
+        <h2>Giới thiệu</h2>
+        <p>
+            Portfolio này tổng hợp 13 bài thực hành CSS cơ bản
+            thuộc học phần Phát triển ứng dụng thương mại điện tử.
+            Mục tiêu của bài thực hành là tìm hiểu cách định dạng
+            các phần tử HTML, tổ chức bố cục và xây dựng giao diện
+            website có tính thẩm mỹ, nhất quán và dễ sử dụng.
+        </p>
+    </section>
+
+    <!-- DANH SÁCH BÀI THỰC HÀNH -->
+    <h2>13 bài thực hành</h2>
+
+    <div class="grid">
+
+        <!-- Exercise 4.1 -->
+        <a class="tile" href="Lab04/lab04-exercise01.html">
+            <span class="num">EXERCISE 4.1</span>
+            <h3>Adding Styles</h3>
+            <p>
+                Định dạng trực tiếp tiêu đề bằng Inline CSS,
+                thay đổi màu chữ và màu nền.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.2 -->
+        <a class="tile" href="Lab04/lab04-exercise02.html">
+            <span class="num">EXERCISE 4.2</span>
+            <h3>Embedded Style Sheets</h3>
+            <p>
+                Sử dụng thẻ style trong phần head để định dạng
+                tiêu đề và thiết lập kiểu chữ.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.3 -->
+        <a class="tile" href="Lab04/lab04-exercise03.html">
+            <span class="num">EXERCISE 4.3</span>
+            <h3>External Style Sheets</h3>
+            <p>
+                Tách các quy tắc CSS thành file riêng và liên kết
+                với HTML thông qua thẻ link.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.4 -->
+        <a class="tile" href="Lab04/lab04-exercise04.html">
+            <span class="num">EXERCISE 4.4</span>
+            <h3>Element, Class, and ID Selectors</h3>
+            <p>
+                Phân biệt bộ chọn phần tử, class và id để định dạng
+                chính xác các thành phần trên website.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.5 -->
+        <a class="tile" href="Lab04/lab04-exercise05.html">
+            <span class="num">EXERCISE 4.5</span>
+            <h3>Attribute Selectors</h3>
+            <p>
+                Lựa chọn phần tử dựa trên thuộc tính title
+                và các điều kiện về giá trị thuộc tính.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.6 -->
+        <a class="tile" href="Lab04/lab04-exercise06.html">
+            <span class="num">EXERCISE 4.6</span>
+            <h3>Pseudo Selectors and Lists</h3>
+            <p>
+                Định dạng trạng thái link, visited, hover
+                và chuyển danh sách điều hướng thành menu ngang.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.7 -->
+        <a class="tile" href="Lab04/lab04-exercise07.html">
+            <span class="num">EXERCISE 4.7</span>
+            <h3>Contextual Selectors</h3>
+            <p>
+                Thực hành các bộ chọn dựa trên quan hệ cha,
+                con, hậu duệ và phần tử cùng cấp.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.8 -->
+        <a class="tile" href="Lab04/lab04-exercise08.html">
+            <span class="num">EXERCISE 4.8</span>
+            <h3>CSS Cascade</h3>
+            <p>
+                Phân tích độ ưu tiên của các bộ chọn CSS
+                và cách trình duyệt xử lý quy tắc xung đột.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.9 -->
+        <a class="tile" href="Lab04/lab04-exercise09.html">
+            <span class="num">EXERCISE 4.9</span>
+            <h3>Borders, Margins, and Padding</h3>
+            <p>
+                Áp dụng CSS Box Model để kiểm soát đường viền,
+                khoảng cách bên trong và bên ngoài phần tử.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.10 -->
+        <a class="tile" href="Lab04/lab04-exercise10.html">
+            <span class="num">EXERCISE 4.10</span>
+            <h3>Background Style</h3>
+            <p>
+                Thiết lập màu nền, bo góc và hiển thị biểu tượng
+                bằng CSS Sprite và background-position.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.11 -->
+        <a class="tile" href="Lab04/lab04-exercise11.html">
+            <span class="num">EXERCISE 4.11</span>
+            <h3>CSS Font Sizes</h3>
+            <p>
+                So sánh các đơn vị kích thước chữ như px,
+                rem và phần trăm trong CSS.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.12 -->
+        <a class="tile" href="Lab04/lab04-exercise12.html">
+            <span class="num">EXERCISE 4.12</span>
+            <h3>CSS Fonts</h3>
+            <p>
+                Tích hợp Google Fonts Lobster và Lato,
+                thiết lập font chính và font dự phòng.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+        <!-- Exercise 4.13 -->
+        <a class="tile" href="Lab04/lab04-exercise13.html">
+            <span class="num">EXERCISE 4.13</span>
+            <h3>CSS Paragraphs</h3>
+            <p>
+                Định dạng văn bản thông qua căn lề, thụt đầu dòng,
+                giãn dòng, giãn chữ và hiệu ứng đổ bóng.
+            </p>
+            <span>Xem bài →</span>
+        </a>
+
+    </div>
+
+    <!-- TỔNG KẾT KIẾN THỨC -->
+    <section class="panel">
+
+        <h2>Kiến thức đã học</h2>
+
+        <p>
+            Thông qua 13 bài thực hành, em đã tìm hiểu ba phương
+            pháp khai báo CSS, cách sử dụng các loại bộ chọn,
+            nguyên tắc Cascade và Specificity. Bên cạnh đó,
+            em hiểu được cách vận dụng Box Model, định dạng
+            hình nền, kiểu chữ và đoạn văn để xây dựng
+            giao diện website.
+        </p>
+
+        <h2>Tự đánh giá</h2>
+
+        <p>
+            Qua Lab 04, em nhận thấy CSS không chỉ giúp cải thiện
+            tính thẩm mỹ mà còn góp phần nâng cao trải nghiệm
+            người dùng. Em đặc biệt quan tâm đến CSS Cascade
+            và Box Model vì đây là những kiến thức giúp kiểm
+            soát giao diện hiệu quả. Trong lĩnh vực thương mại
+            điện tử, em có thể vận dụng CSS để thiết kế thẻ
+            sản phẩm, bộ lọc tìm kiếm, nút thêm vào giỏ hàng
+            và khu vực hiển thị chương trình khuyến mãi.
+            Một giao diện rõ ràng, nhất quán sẽ giúp khách hàng
+            dễ dàng tìm kiếm thông tin và thực hiện thao tác
+            mua sắm. Trong thời gian tới, em cần tiếp tục
+            thực hành CSS Grid, Flexbox và Responsive Design
+            để phát triển các website thương mại điện tử
+            chuyên nghiệp hơn.
+        </p>
+
+    </section>
+
+    <!-- CHÂN TRANG -->
+    <footer>
+        Lab 04 · Vũ Thị Ngọc Ánh
+    </footer>
+
+</main>
+</body>
+</html>
